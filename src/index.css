@@ -184,8 +184,18 @@ h1 {
   margin-top: 2px;
 }
 
+.tabs button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #16130f;
+}
+
+.tabs button[aria-pressed='true'] strong,
 .tabs button[aria-pressed='true'] span {
-  color: #5c5348;
+  color: #2a241c;
+}
+
+.tabs button[aria-pressed='true'] span {
+  color: #4a4036;
 }
 
 .workspace {
